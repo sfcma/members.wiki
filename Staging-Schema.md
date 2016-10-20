@@ -182,7 +182,3 @@ This is just a verification step of the schema on staging, and ensure it matches
         "paranoid_verified_at" timestamp without time zone,
         "deleted_at" timestamp without time zone
     );
-`pt" integer DEFAULT 0,
-    "paranoid_verified_at" timestamp without time zone,
-    "deleted_at" timestamp without time zone
-);
