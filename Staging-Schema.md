@@ -1,6 +1,6 @@
 This is just a verification step of the schema on staging, and ensure it matches expectations.
 
-  `  This is just a verification step of the schema on staging, and ensure it matches expectations.
+  `  
 
     CREATE TABLE "absences" (
         "id" integer NOT NULL,
